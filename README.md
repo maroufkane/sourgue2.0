@@ -1,5 +1,7 @@
 # AgriHelper
 
+> **Prototype 2025, projet archivé.** Ce dépôt n'évolue plus. Le diagnostic de maladies est simulé et trois pages sur quatre sont vides.
+
 AgriHelper is a French-language Flutter prototype for agricultural support. The
 main menu links to disease assistance, farm management, financial access, and
 an agricultural marketplace.
